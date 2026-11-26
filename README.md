@@ -1,138 +1,104 @@
-![image](https://github.com/user-attachments/assets/25ed810f-77aa-42ca-85f5-8d8aef707ff9)
-<!-- Título -->
-# Meus Projetos Open Source
+![Isaque Pinheiro](https://github.com/user-attachments/assets/25ed810f-77aa-42ca-85f5-8d8aef707ff9)
 
-<!-- Descrição -->
-Esta é uma lista dos meus projetos open source, hoje mantidos na organização [**ModernDelphiWorks**](https://github.com/ModernDelphiWorks). Aqui você encontrará informações sobre cada projeto e como contribuir com eles.
+# Isaque Pinheiro
 
-> ℹ️ **Importante:** os projetos antigos publicados na organização **HashLoad** (DMFBr, ECLBr, ORMBr, DBEBr, DBCBr, CQLBr, JSONBr, InjectorBr, ResultPairBr) foram **descontinuados**. Eles foram reescritos, modernizados e renomeados, e seguem sendo mantidos sob a organização [**ModernDelphiWorks**](https://github.com/ModernDelphiWorks). Veja a tabela de equivalência abaixo.
+**Embarcadero MVP · Senior Software Engineer · Founder of Tecsis Informática**
 
-## Sumário
+Building mission-critical enterprise systems, open-source frameworks for **Delphi / Lazarus** ([ModernDelphiWorks](https://github.com/ModernDelphiWorks)), **AI agents inside RAD Studio**, and native visual developer tooling in **Rust** ([ModernRustWorks](https://github.com/ModernRustWorks)).
 
-- [Lista de Projetos](#lista-de-projetos)
-- [Projetos antigos → atuais](#-projetos-antigos--atuais)
-- [Contribuição](#%EF%B8%8F-contribui%C3%A7%C3%A3o)
-- [Licença](#%EF%B8%8F-licen%C3%A7a)
-- [Contato](#-contato)
+[![Portal](https://img.shields.io/badge/Portal-isaquepinheiro.com.br-2563eb?style=flat-square)](https://isaquepinheiro.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-isaquepinheirooficialbr-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/isaquepinheirooficialbr/)
+[![YouTube Delphi & AI](https://img.shields.io/badge/YouTube-@isaquepinheirooficialbr-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@isaquepinheirooficialbr)
+[![YouTube CrawRAD](https://img.shields.io/badge/YouTube-@CrawRAD-ea580c?style=flat-square&logo=youtube)](https://www.youtube.com/@CrawRAD)
+[![Email](https://img.shields.io/badge/Email-isaquesp@gmail.com-060d1c?style=flat-square&logo=gmail)](mailto:isaquesp@gmail.com)
 
-<!-- Lista de Projetos -->
-## Lista de Projetos
+> 📍 Aracruz, Espírito Santo, Brazil · 🌐 Bilingual Portal & Technical Blog (EN / PT-BR) with 130+ articles at **[isaquepinheiro.com.br](https://isaquepinheiro.com.br)**
 
-A seguir, uma lista dos meus projetos open source atuais:
+---
 
-### ⚙️ [Nidus for Delphi](https://github.com/ModernDelphiWorks/Nidus)
+## Flagship Projects
 
-**Nidus** é um framework modular e altamente escalável para aplicações e microsserviços em Delphi, profundamente inspirado nos padrões arquiteturais modernos do **NestJS**. Oferece uma arquitetura pronta para uso corporativo com Injeção de Dependência (DI) avançada, organização modular, *validation pipes* via atributos RTTI (`[IsEmail]`, `[IsUUID]`, `[IsStrongPassword]`...), *security guards*, *object pooling* de alta concorrência, adaptadores de cache e microsserviços RPC nativos sobre socket. É o sucessor do antigo **DMFBr**.
+### 🦀 [CrawRAD](https://github.com/ModernRustWorks/crawrad) — Visual IDE for Rust
+`Rust` · `GNU GPLv3`
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/Nidus/)
+Build desktop applications with the productivity and speed of a native RAD IDE: design forms visually, wire properties and events in the Object Inspector, and compile native Rust binaries with zero runtime overhead.
 
-### ⚙️ [ModernSyntax for Delphi](https://github.com/ModernDelphiWorks/ModernSyntax)
+- 🌐 [Official Page](https://isaquepinheiro.com.br/crawrad) · 📖 [Manual](https://isaquepinheiro.com.br/crawrad/manual/) · 🦀 [Borrow Crab Interactive Game](https://isaquepinheiro.com.br/borrow-crab) · 📦 [Releases](https://github.com/ModernRustWorks/crawrad/releases) · ▶️ [@CrawRAD on YouTube](https://www.youtube.com/@CrawRAD)
 
-**ModernSyntax** é um toolkit leve e de alto desempenho de programação funcional e sintaxe moderna para Delphi, trazendo recursos encontrados em linguagens contemporâneas como **Rust**, **Kotlin**, **C#** e **Haskell**. Inclui tipos opcionais seguros (`TOption<T>`) contra *null-reference*, fluxo funcional de erros (`TResultPair<S,F>`), *pattern matching* (`TMatch<T>`), agendamento assíncrono no estilo *async/await*, *tuples* e *currying*. É o sucessor dos antigos **ECLBr** e **ResultPairBr**.
+---
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/ModernSyntax/)
+### 🤖 [Aefos AI](https://github.com/ModernDelphiWorks/Aefos) — AI inside RAD Studio
+`Delphi · AI / MCP` · `GNU GPLv3 · Open Source`
 
-### ⚙️ [Janus for Delphi](https://github.com/ModernDelphiWorks/Janus)
+Your favorite AI CLI (Claude Code, Codex, Gemini, GitHub Copilot CLI) running natively inside RAD Studio 12 and 13 (32-bit & 64-bit) with integrated **Chat**, **VTerm terminal**, and an **MCP server** that safely reads and edits open units and `.dfm` forms.
 
-**Janus** é um framework ORM (Object-Relational Mapping) de alto desempenho para Delphi — a evolução e o **sucessor do framework ORMBr**. Ele faz a ponte entre modelos de domínio orientados a objetos e estruturas de banco de dados relacional, tratando mapeamentos de metadados via atributos RTTI, eliminando o *boilerplate* de SQL/conexão e oferecendo containers DataSet/ObjectSet, hierarquias master-detail (`TManagerDataSet`), *lazy loading* transparente via *proxies* RTTI e um *wizard* de geração de código integrado à IDE do Delphi.
+- 🌐 [Official Page](https://isaquepinheiro.com.br/aefos) · 📖 [Manual](https://isaquepinheiro.com.br/aefos/manual/) · 📦 [Releases](https://github.com/ModernDelphiWorks/Aefos/releases) · 💻 [Source Code](https://github.com/ModernDelphiWorks/Aefos)
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/Janus/)
+---
 
-### ⚙️ [DataEngine for Delphi/Lazarus](https://github.com/ModernDelphiWorks/DataEngine)
+## Delphi Ecosystem — [ModernDelphiWorks](https://github.com/ModernDelphiWorks)
 
-**DataEngine** é um framework modular e extensível de abstração de *engine* de banco de dados para Delphi e Lazarus. Fornece uma camada de interface uniforme que desacopla a aplicação dos *drivers* específicos do banco, permitindo escrever código agnóstico (FireDAC, dbExpress, UniDAC, Zeos...). Conta com *connection pooling* multi-tenant, monitoramento inteligente de *queries* e cache avançado do lado cliente. É o sucessor do antigo **DBEBr**.
+Proven and modern open-source frameworks to accelerate ERPs and enterprise software.
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/DataEngine/)
+| Project | Stack | License | Focus |
+| :--- | :--- | :--- | :--- |
+| ⚡ [**Janus ORM**](https://github.com/ModernDelphiWorks/Janus) | Delphi / Lazarus | MIT | RTTI ORM, composite PKs, associations & dialect DML |
+| 💾 [**DataEngine**](https://github.com/ModernDelphiWorks/DataEngine) | Delphi / Lazarus | MIT | Driver-agnostic data access layer (FireDAC, UniDAC, Zeos) |
+| 🔎 [**Colligo**](https://github.com/ModernDelphiWorks/Colligo) | Delphi / Lazarus | MIT | LINQ-style in-memory fluent queries with lazy evaluation |
+| 🔍 [**FluentSQL**](https://github.com/ModernDelphiWorks/FluentSQL) | Delphi / Lazarus | MIT | Fluent SQL/MQL builder with dialect qualifiers & joins |
+| 💉 [**InjectContainer**](https://github.com/ModernDelphiWorks/InjectContainer) | Delphi / Lazarus | MIT | Thread-safe IoC / Dependency Injection container |
+| 📜 [**JsonFlow**](https://github.com/ModernDelphiWorks/JsonFlow) | Delphi / Lazarus | MIT | End-to-end JSON serialization, path editing & schema validation |
+| 🗄️ [**MetaDbDiff**](https://github.com/ModernDelphiWorks/MetaDbDiff) | Delphi / Lazarus | MIT | Automatic database schema diff & DDL migration scripts |
+| 🧩 [**ModernSyntax**](https://github.com/ModernDelphiWorks/ModernSyntax) | Delphi / Lazarus | MIT | `Option`, `ResultPair`, pattern matching & async/await in Pascal |
+| 📦 [**Nidus**](https://github.com/ModernDelphiWorks/Nidus) | Delphi · Horse | MIT | Modular framework & DI on top of Horse inspired by NestJS |
+| 📁 [**ProjectsManagerPlus**](https://github.com/ModernDelphiWorks/ProjectsManagerPlus) | Delphi · RAD Studio | Apache-2.0 | RAD Studio OTA extensions for physical folders & batch management |
 
-### ⚙️ [MetaDbDiff for Delphi/Lazarus](https://github.com/ModernDelphiWorks/MetaDbDiff)
+<details>
+<summary><strong>Explore detailed descriptions & documentation links</strong></summary>
 
-**MetaDbDiff** é uma *engine* de comparação de metadados de banco de dados e geração de *scripts* DDL de migração para Delphi e Lazarus. Permite comparar dois *schemas* físicos, ou comparar diretamente um modelo de entidades Pascal (classes ORM) com um banco ativo, gerando *scripts* de sincronização precisos (tabelas, colunas, tipos, *primary/foreign keys* e índices). É o sucessor do antigo **DBCBr**.
+- **⚡ [Janus ORM](https://github.com/ModernDelphiWorks/Janus)** — Modern ORM with RTTI attributes, composite primary keys, associations, master-detail hierarchies (`TManagerDataSet`), transparent lazy loading via RTTI proxies, and multi-dialect DML. · 📖 [Docs](https://moderndelphiworks.github.io/Janus/)
+- **💾 [DataEngine](https://github.com/ModernDelphiWorks/DataEngine)** — Data access layer decoupled from physical drivers (FireDAC, UniDAC, Zeos, dbExpress), featuring multi-tenant connection pooling, query monitoring, and client-side caching. · 📖 [Docs](https://moderndelphiworks.github.io/DataEngine/)
+- **🔎 [Colligo](https://github.com/ModernDelphiWorks/Colligo)** — LINQ-style in-memory fluent queries over lists, collections, arrays, and datasets with lazy evaluation (`IColligoEnumerable<T>`, `IColligoQueryable<T>`). · 📖 [Docs](https://moderndelphiworks.github.io/Colligo/)
+- **🔍 [FluentSQL](https://github.com/ModernDelphiWorks/FluentSQL)** — Fluent SQL/MQL string builder with dialect qualifiers, safe joins, and pagination — completely driver-agnostic. · 📖 [Docs](https://moderndelphiworks.github.io/FluentSQL/)
+- **💉 [InjectContainer](https://github.com/ModernDelphiWorks/InjectContainer)** — Thread-safe IoC container and dependency injection with Singleton, Transient, and Scoped lifecycles, RTTI caching, and automatic circular dependency detection. · 📖 [Docs](https://moderndelphiworks.github.io/InjectContainer/)
+- **📜 [JsonFlow](https://github.com/ModernDelphiWorks/JsonFlow)** — End-to-end JSON framework: fast parsing, building, object↔JSON serialization, in-place path editing (`user.address[0].zip`), and JSON Schema Draft 7 validation. · 📖 [Docs](https://moderndelphiworks.github.io/JsonFlow/)
+- **🗄️ [MetaDbDiff](https://github.com/ModernDelphiWorks/MetaDbDiff)** — Automatic database schema diff and DDL migration synchronization between live databases and Delphi entity models. · 📖 [Docs](https://moderndelphiworks.github.io/MetaDbDiff/)
+- **🧩 [ModernSyntax](https://github.com/ModernDelphiWorks/ModernSyntax)** — `TOption<T>`, `TResultPair<S,F>`, `TMatch<T>` pattern matching, async/await scheduling, tuples, and currying inspired by Rust, Kotlin, C#, and Haskell for modern Pascal. · 📖 [Docs](https://moderndelphiworks.github.io/ModernSyntax/)
+- **📦 [Nidus](https://github.com/ModernDelphiWorks/Nidus)** — Modular framework and dependency injection on top of Horse inspired by NestJS, with RTTI validation pipes, security guards, caching adapters, and socket RPC microservices. · 📖 [Docs](https://moderndelphiworks.github.io/Nidus/)
+- **📁 [ProjectsManagerPlus](https://github.com/ModernDelphiWorks/ProjectsManagerPlus)** — RAD Studio OTA extension adding physical unit/folder creation, batch folder import, and safe removal directly in the Project Manager.
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/MetaDbDiff/)
+</details>
 
-### ⚙️ [FluentSQL for Delphi/Lazarus](https://github.com/ModernDelphiWorks/FluentSQL)
+---
 
-**FluentSQL** é uma biblioteca moderna e agnóstica de geração de *scripts* SQL/MQL para Delphi e Lazarus. Seu contrato é simples: **apenas emite `string`** — *scripts* SQL padrão (ou equivalentes específicos do *driver*, como MQL/JSON para MongoDB) através de uma API fluente e orientada a objetos com encadeamento de métodos. Sem conexão ativa, sem execução no servidor e sem validação interna — totalmente desacoplado, ideal como dependência de ORMs como o **Janus**. É o sucessor do antigo **CQLBr**.
+## Technical Blog & Video Channels
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/FluentSQL/)
+- **Portal & Technical Blog (EN & PT-BR):** [isaquepinheiro.com.br](https://isaquepinheiro.com.br) — Articles, documentation, interactive tools, and courses.
+- **YouTube — [@isaquepinheirooficialbr](https://www.youtube.com/@isaquepinheirooficialbr):** Delphi, Software Architecture, Frameworks (Janus, Nidus, FluentSQL, JsonFlow), and Aefos AI.
+- **YouTube — [@CrawRAD](https://www.youtube.com/@CrawRAD):** Visual development in Rust, IDE tutorials, and release walkthroughs.
 
-### ⚙️ [FluentQuery for Delphi/Lazarus](https://github.com/ModernDelphiWorks/FluentQuery)
+---
 
-**FluentQuery** é uma biblioteca de programação funcional e manipulação de coleções para Delphi e Lazarus, fortemente inspirada no **LINQ do C#** e nas APIs de *stream* de Java, Kotlin e Rust. Introduz estruturas baseadas em *records* (`IFluentEnumerable<T>` e `IFluentQueryable<T>`) para consultar, filtrar, mapear, ordenar e agregar coleções e *datasets* em memória. Utiliza *Lazy Evaluation* (execução adiada) para evitar alocações intermediárias, garantindo desempenho excepcional e baixo consumo de memória.
+## Contributing & Licenses
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/FluentQuery/)
+Contributions, bug reports, and pull requests are welcome across both organizations: [ModernDelphiWorks](https://github.com/ModernDelphiWorks) and [ModernRustWorks](https://github.com/ModernRustWorks).
 
-### ⚙️ [JsonFlow for Delphi/Lazarus](https://github.com/ModernDelphiWorks/JsonFlow)
+1. Fork the target repository
+2. Create a feature branch (`git checkout -b feat/your-feature`)
+3. Commit your changes and open a Pull Request
 
-**JsonFlow** é um framework de alto desempenho de serialização, manipulação dinâmica e validação de JSON (JSON Schema Draft 7) para Delphi e Lazarus. Reúne serialização rápida de objetos, edição dinâmica de JSON *in-place* (via *path strings* como `user.address[0].zip`) e validação robusta de *schema* sob uma API fluente e elegante, com *navigation cache*, modo *batch* e *object pooling* multi-thread. É o sucessor do antigo **JSONBr**.
+**Licenses:**
+- **MIT License:** `Janus`, `DataEngine`, `Colligo`, `FluentSQL`, `InjectContainer`, `JsonFlow`, `MetaDbDiff`, `ModernSyntax`, `Nidus`
+- **GNU GPLv3:** `CrawRAD`, `Aefos AI`
+- **Apache-2.0:** `ProjectsManagerPlus`
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/JsonFlow/)
+Always check the `LICENSE` file in each repository for full details.
 
-### ⚙️ [InjectContainer for Delphi](https://github.com/ModernDelphiWorks/InjectContainer)
+---
 
-**InjectContainer** é um *container* de Injeção de Dependência (DI) *thread-safe* e de alto desempenho para Delphi. Desacopla classes e interfaces dinamicamente com baixíssimo *overhead*, usando um cache RTTI otimizado, *pooling* de instâncias e detecção automática de dependências circulares. Suporta *Singletons*, *Factories*, *LazyLoads* e classes baseadas em interface, com *logging* completo do ciclo de vida dos objetos. É o sucessor do antigo **InjectorBr**.
+## Connect
 
-📖 [Clique aqui para acessar a documentação do projeto](https://moderndelphiworks.github.io/InjectContainer/)
-
-### 🤖 [Aefos — AI for Delphi](https://github.com/ModernDelphiWorks/Aefos)
-
-**Aefos** (Agent Execution Flow Orchestration System) traz a sua CLI de IA favorita — Claude Code, Codex, GitHub Copilot CLI, Gemini — para **dentro** do RAD Studio (Delphi 13), com plugins de **Chat** e **Terminal** de IA integrados à IDE. Este repositório é a casa pública do produto: downloads, manual do usuário e abertura de *issues*.
-
-📖 [Manual do Usuário](https://moderndelphiworks.github.io/Aefos/)
-
-> 📄 Licença proprietária (EULA) — edição Community gratuita. Não é open source / MIT.
-
-### 🧩 [ProjectsManagerPlus for Delphi](https://github.com/ModernDelphiWorks/ProjectsManagerPlus)
-
-**ProjectsManagerPlus** é um conjunto de extensões para o *Project Manager* da IDE do Delphi, ampliando a produtividade no gerenciamento de projetos e *project groups*.
-
-<!-- Projetos antigos → atuais -->
-## 🔄 Projetos antigos → atuais
-
-Os projetos abaixo, antes publicados na organização **HashLoad**, foram descontinuados e substituídos pelas versões modernizadas na organização **ModernDelphiWorks**:
-
-| Projeto antigo (HashLoad) | Projeto atual (ModernDelphiWorks) | Categoria |
-| --- | --- | --- |
-| DMFBr | [Nidus](https://github.com/ModernDelphiWorks/Nidus) | Framework modular / microsserviços |
-| ECLBr · ResultPairBr | [ModernSyntax](https://github.com/ModernDelphiWorks/ModernSyntax) | Programação funcional / sintaxe moderna |
-| ORMBr | [Janus](https://github.com/ModernDelphiWorks/Janus) | ORM |
-| DBEBr | [DataEngine](https://github.com/ModernDelphiWorks/DataEngine) | Abstração de engine de banco |
-| DBCBr | [MetaDbDiff](https://github.com/ModernDelphiWorks/MetaDbDiff) | Comparação de metadados / DDL |
-| CQLBr | [FluentSQL](https://github.com/ModernDelphiWorks/FluentSQL) | Builder de SQL fluente |
-| JSONBr | [JsonFlow](https://github.com/ModernDelphiWorks/JsonFlow) | JSON / serialização / schema |
-| InjectorBr | [InjectContainer](https://github.com/ModernDelphiWorks/InjectContainer) | Injeção de dependência |
-
-<!-- Contribuição -->
-## ⛏️ Contribuição
-
-Eu adoraria receber contribuições para os meus projetos open source. Se você tiver alguma ideia ou correção de bug, sinta-se à vontade para abrir uma issue ou enviar uma pull request no projeto correspondente em [ModernDelphiWorks](https://github.com/ModernDelphiWorks).
-
-Para enviar uma pull request, siga estas etapas:
-
-1. Faça um fork do projeto
-2. Crie uma nova branch (`git checkout -b minha-nova-funcionalidade`)
-3. Faça suas alterações e commit (`git commit -am 'Adicionando nova funcionalidade'`)
-4. Faça push da branch (`git push origin minha-nova-funcionalidade`)
-5. Abra uma pull request
-
-<!-- Licença -->
-## ✍️ Licença
-
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-
-A maior parte dos projetos é licenciada sob **MIT**. Exceções:
-
-- **Aefos** — licença proprietária (EULA), com edição Community gratuita.
-- **ProjectsManagerPlus** — licença **Apache-2.0**.
-
-Consulte sempre o arquivo `LICENSE` no repositório de cada projeto.
-
-<!-- Contato -->
-## 💬 Contato
-
-- [Telegram](https://t.me/ormbr)
-- [Website](https://www.isaquepinheiro.com.br)
-- [Youtube Channel](https://www.youtube.com.br/isaquepinheirooficialbr)
-- [FaceBook](https://www.facebook.com/isaquepinheirooficialbr)
-- [Instagram](https://www.instagram.com/isaquepinheirooficialbr)
-- [Linkedin](https://www.linkedin.com/in/isaquepinheirooficialbr)
+- 🌐 **Portal:** [https://isaquepinheiro.com.br](https://isaquepinheiro.com.br)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/isaquepinheirooficialbr/](https://www.linkedin.com/in/isaquepinheirooficialbr/)
+- ▶️ **YouTube:** [@isaquepinheirooficialbr](https://www.youtube.com/@isaquepinheirooficialbr) · [@CrawRAD](https://www.youtube.com/@CrawRAD)
+- ✉️ **Email:** [isaquesp@gmail.com](mailto:isaquesp@gmail.com)
