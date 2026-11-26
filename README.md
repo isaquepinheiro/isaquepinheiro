@@ -1,5 +1,7 @@
 ![Isaque Pinheiro](https://github.com/user-attachments/assets/25ed810f-77aa-42ca-85f5-8d8aef707ff9)
 
+> 🌐 **🇺🇸 English** · [🇧🇷 Português (Brasil)](./README.pt-BR.md)
+
 # Isaque Pinheiro
 
 **Embarcadero MVP · Senior Software Engineer · Founder of Tecsis Informática**
